@@ -1,0 +1,6 @@
+{
+  "name": "Phynies Kitchen",
+  "description": "Award-winning luxury Nigerian restaurant website for Phynies Kitchen, featuring premium cuisine, branch locators, high-fidelity gallery, interactive branch map, and responsive online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
